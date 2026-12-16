@@ -1,30 +1,150 @@
+# THEZACHSTACK Home Lab
+# Last updated: 2026-12-16
+
 # OS
 .DS_Store
 Thumbs.db
+Desktop.ini
 
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
 
 # Ansible
 *.retry
+.ansible/
 .vagrant/
+.vault_pass
+.vault_password
+.vault-password
+vault_pass.txt
+vault_password.txt
+vault_password_file
+inventory/private/
+inventories/private/
 
 # Terraform
 *.tfstate
 *.tfstate.*
 .terraform/
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Environment variables
+.env
+.env.*
+.envrc
+!.env.example
+!.env.template
+
+# Secrets and credentials
+secrets.yml
+secrets.yaml
+secrets.json
+secrets/
+vault/
+credentials.yml
+credentials.yaml
+credentials.json
+credentials/
+tokens/
+*.secret
+
+# SSH and TLS private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*.jks
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+database-dumps/
+backups/
+
+# Virtualization artifacts
+*.iso
+*.qcow2
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.ova
+*.img
+
+# Network captures and diagnostics
+*.pcap
+*.pcapng
+*.cap
+captures/
+diagnostics/
+
+# Private network configurations
+configs/private/
+network-backups/
+running-config
+startup-config
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+logs/
+tmp/
+
+# API and integration artifacts
+*.postman_environment.json
+api-tokens/
+webhook-payloads/
 
 # Editors / IDEs
 .vscode/
 .idea/
+.history/
 
-# Logs
-*.log
+# Private operational documentation
+private/
+docs/private/
+exports/
+artifacts/
 
-# Secrets (never commit)
-secrets.yml
-vault/
-*.pem
-*.key
+# AI and machine learning artifacts
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+models/checkpoints/
+datasets/private/
